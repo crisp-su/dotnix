@@ -33,7 +33,6 @@
 
     quadlet-nix = {
       url = "github:SEIAROTg/quadlet-nix/main";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     stylix = {
