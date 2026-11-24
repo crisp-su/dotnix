@@ -25,8 +25,8 @@ inputs.nixpkgs.lib.nixosSystem (
       self.nixosOptions
 
       inputs.home-manager.nixosModules.default
-      inputs.impermanence.nixosModules.default
       inputs.sops-nix.nixosModules.default
+      inputs.impermanence.nixosModules.default
       inputs.stylix.nixosModules.default
       inputs.niri.nixosModules.niri
       inputs.noctalia.nixosModules.default

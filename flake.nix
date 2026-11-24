@@ -10,6 +10,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    sops-nix = {
+      url = "github:Mic92/sops-nix/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     disko = {
       url = "github:nix-community/disko/master";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -21,22 +26,17 @@
       inputs.home-manager.follows = "home-manager";
     };
 
-    sops-nix = {
-      url = "github:Mic92/sops-nix/master";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    deploy-rs = {
-      url = "github:serokell/deploy-rs/master";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     quadlet-nix = {
       url = "github:SEIAROTg/quadlet-nix/main";
     };
 
     stylix = {
       url = "github:nix-community/stylix/master";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    catppuccin = {
+      url = "github:catppuccin/nix/main";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -67,24 +67,24 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    catppuccin = {
-      url = "github:catppuccin/nix/main";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     hermes-agent = {
       url = "github:NousResearch/hermes-agent/main";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    dotnvim = {
-      url = "github:OuOich/dotnvim/master";
     };
 
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake/main";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
+    };
+
+    dotnvim = {
+      url = "github:OuOich/dotnvim/master";
+    };
+
+    deploy-rs = {
+      url = "github:serokell/deploy-rs/master";
+      inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
