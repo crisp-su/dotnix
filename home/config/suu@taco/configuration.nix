@@ -28,6 +28,7 @@
 
     ../suu/programs/bat
     ../suu/programs/bruno
+    ../suu/programs/chatgpt
     ../suu/programs/copyq
     ../suu/programs/dasel
     ../suu/programs/devenv

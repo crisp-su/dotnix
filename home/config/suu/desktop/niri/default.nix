@@ -213,6 +213,14 @@ lib.mkMerge [
 
           {
             matches = [
+              { app-id = "^chatgpt$"; }
+            ];
+
+            open-maximized = true;
+          }
+
+          {
+            matches = [
               { app-id = "^steam$"; }
             ];
 
