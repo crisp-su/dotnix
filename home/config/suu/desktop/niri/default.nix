@@ -12,6 +12,8 @@ lib.mkMerge [
       wl-clipboard
     ];
 
+    home.sessionVariables.NIXOS_OZONE_WL = "1";
+
     programs.niri = {
       settings = {
         xwayland-satellite.path = lib.getExe pkgs.xwayland-satellite-unstable;
