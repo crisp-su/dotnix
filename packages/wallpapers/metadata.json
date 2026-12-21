@@ -564,22 +564,6 @@
       "hash": "sha256-+iCArcFOBaWKvKyLKeTzDZuqZyDuw1fwhwhiFxRtY6Y="
     },
 
-    "wallhaven-o59rep": {
-      "description": null,
-      "category": "anime",
-      "refs": [
-        "https://wallhaven.cc/w/o59rep",
-        "https://t.bilibili.com/301496628191442474"
-      ],
-      "source": "wallhaven",
-      "resolution": "4096x2160",
-      "ratio": 1.9,
-      "file_type": "image/jpeg",
-      "file_size": 11230928,
-      "url": "https://w.wallhaven.cc/full/o5/wallhaven-o59rep.jpg",
-      "hash": "sha256-yzs9jCOxZAO6H9AlYlThp5AFnQZrb4guPFUwG9kdo8k="
-    },
-
     "wallhaven-vg3k1m": {
       "description": null,
       "category": "anime",
