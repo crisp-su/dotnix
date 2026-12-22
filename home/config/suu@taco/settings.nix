@@ -6,7 +6,7 @@
       colorscheme = "catppuccin-mocha";
 
       wallpaper = {
-        default = dotnix.pkgs.wallpapers.items.wallhaven-qr3mdr;
+        default = dotnix.pkgs.wallpapers.items.wallhaven-21zgv6;
       };
     };
   };
