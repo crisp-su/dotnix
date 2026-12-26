@@ -26,6 +26,7 @@
     ../suu/desktop/noctalia
     ../suu/desktop/im
 
+    ../suu/programs/android-tools
     ../suu/programs/bat
     ../suu/programs/bruno
     ../suu/programs/chatgpt
