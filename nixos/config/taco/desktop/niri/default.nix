@@ -6,6 +6,8 @@
     package = pkgs.niri;
   };
 
+  services.gnome.at-spi2-core.enable = true;
+
   xdg.portal.extraPortals = [ pkgs.xdg-desktop-portal-termfilechooser ];
 
   xdg.portal.config.niri = {
