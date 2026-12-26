@@ -10,7 +10,12 @@ lib.mkMerge [
   {
     home.packages = with pkgs; [
       wl-clipboard
+      wtype
+
+      grim
     ];
+
+    dconf.settings."org/gnome/desktop/interface".toolkit-accessibility = true;
 
     home.sessionVariables.NIXOS_OZONE_WL = "1";
 
