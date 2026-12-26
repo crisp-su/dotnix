@@ -23,6 +23,7 @@
     ./desktop/ly
     ./desktop/niri
 
+    ./programs/nix-ld
     ./programs/fish
     ./programs/gnupg
     ./programs/steam
