@@ -152,7 +152,8 @@
         nixosOptions = import (self + /nixos/options);
 
         nixosConfigurations = {
-          mochi = import (self + /nixos/config/mochi/system.nix) { inherit self inputs; };
+          # mochi is temporarily offline. Maintenance is paused.
+          # mochi = import (self + /nixos/config/mochi/system.nix) { inherit self inputs; };
           taco = import (self + /nixos/config/taco/system.nix) { inherit self inputs; };
           vps-rainyun-gofer = import (self + /nixos/config/vps-rainyun-gofer/system.nix) {
             inherit self inputs;
